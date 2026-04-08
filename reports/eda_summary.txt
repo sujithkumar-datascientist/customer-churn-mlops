@@ -1,0 +1,10 @@
+Customers: 7043
+Columns: 21
+Missing values total: 11
+Churn rate: 0.2654
+
+Churn rate by Contract:
+      Contract  churn_rate
+Month-to-month    0.427097
+      One year    0.112695
+      Two year    0.028319
