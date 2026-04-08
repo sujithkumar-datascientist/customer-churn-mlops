@@ -1,0 +1,70 @@
+powershell -NoProfile -Command "@'
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Data files (don't commit raw data to git)
+data/raw/*
+!data/raw/.gitkeep
+*.csv
+*.xlsx
+*.zip
+
+# Models (large files)
+models/*.pkl
+models/*.h5
+models/*.pt
+
+# MLflow
+mlruns/
+mlartifacts/
+
+# DVC
+.dvc/cache
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Environment variables
+.env
+.env.local
+
+# Reports
+reports/*.pdf
+reports/*.html
+
+# OS
+Thumbs.db
+.DS_Store
+'@ | Set-Content -Encoding UTF8 .gitignore"
