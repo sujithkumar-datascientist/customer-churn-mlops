@@ -19,7 +19,6 @@ shap==0.42.1
 # MLOps Tools
 mlflow==2.5.0
 dvc<4
-evidently==0.4.5
 
 # API & Dashboard
 streamlit==1.25.0
