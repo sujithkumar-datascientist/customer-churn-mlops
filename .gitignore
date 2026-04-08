@@ -45,6 +45,7 @@ data/raw/*
 models/*.pkl
 models/*.h5
 models/*.pt
+models/*.joblib
 
 # MLflow
 mlruns/
