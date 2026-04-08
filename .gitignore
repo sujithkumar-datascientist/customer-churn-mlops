@@ -38,6 +38,7 @@ data/raw/*
 !data/raw/*.dvc
 !data/raw/.gitignore
 *.csv
+!models/model_comparison.csv
 *.xlsx
 *.zip
 
