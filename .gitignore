@@ -35,6 +35,8 @@ env/
 # Data files (don't commit raw data to git)
 data/raw/*
 !data/raw/.gitkeep
+!data/raw/*.dvc
+!data/raw/.gitignore
 *.csv
 *.xlsx
 *.zip
