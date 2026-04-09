@@ -1,8 +1,17 @@
+from pathlib import Path
 import pandas as pd
-from src.inference import predict_proba
+import pytest
+
+from src.inference import predict_proba, get_project_root
 
 def test_predict_proba_range():
-    # Minimal payload (missing fields are okay; inference fills with NaN and imputes)
+    root = get_project_root()
+    model_path = root / "models" / "best_model.joblib"
+    preproc_path = root / "models" / "preprocessor.joblib"
+
+    if not model_path.exists() or not preproc_path.exists():
+        pytest.skip("Model artifacts not found (best_model.joblib / preprocessor.joblib).")
+
     row = pd.DataFrame([{
         "tenure": 12,
         "MonthlyCharges": 70.0,
