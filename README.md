@@ -1,8 +1,13 @@
 # Customer Churn Prediction (End-to-End Data Science + MLOps)
-
 This repository contains an end-to-end machine learning project to predict **customer churn** using the Kaggle *Telco Customer Churn* dataset.  
-It includes:
 
+## Data Source & Attribution
+- Dataset: **Telco Customer Churn** (Kaggle)
+  - Source: https://www.kaggle.com/datasets/blastchar/telco-customer-churn
+  - Note: The raw dataset is **not included** in this repository. To reproduce results, download it using the Kaggle API as described in this README.
+- All project code and documentation in this repository are created by the author of this repo unless otherwise stated.
+
+It includes:
 - EDA in **Jupyter Notebook**
 - A reproducible preprocessing pipeline in `src/`
 - Model training + experiment tracking with **MLflow**
