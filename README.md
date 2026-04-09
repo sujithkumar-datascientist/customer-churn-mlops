@@ -12,6 +12,22 @@ It includes:
 - Basic automated testing with **pytest**
 - CI pipeline with **GitHub Actions**
 
+### Screenshots: 
+### Streamlit Dashboard (Prediction)
+![Streamlit prediction](assets/screenshots/streamlit_prediction.png)
+
+### MLflow Experiment Tracking
+![MLflow runs](assets/screenshots/mlflow_runs.png)
+
+### FastAPI Swagger UI
+![FastAPI docs](assets/screenshots/fastapi_swagger.png)
+
+### Jupyter EDA Analysis
+![EDA Analysis](assets/screenshots/jupyter_eda_analysis.png)
+
+### Docker Containers
+![Dockert contain](assets/screenshots/Docker_containers.png)
+
 ---
 
 ## Table of Contents
